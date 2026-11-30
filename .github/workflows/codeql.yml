@@ -8,7 +8,7 @@ on:
     paths-ignore:
       - '**/*.md'
   schedule:
-    - cron: "0 0 * * 0"
+    - cron: "0 0 * * 1" # weekly monday
   workflow_dispatch:
 
 permissions:
